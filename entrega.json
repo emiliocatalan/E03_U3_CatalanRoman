@@ -1,9 +1,10 @@
 {
   "evaluacion": "H03",
   "integrantes": [
-    "COMPLETAR"
+    "Emilio Catalán Contreras",
+    "Agustín Román"
   ],
-  "url_repositorio": "COMPLETAR",
-  "commit": "COMPLETAR",
-  "estado": "por_completar"
+  "url_repositorio": "https://github.com/emiliocatalan/E03_U3_CatalanRoman",
+  "commit": "365f593b23d332edf766336b4f0ecfe7bc87f0f5",
+  "estado": "completo"
 }
