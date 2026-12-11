@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.rst
+*.db
+*.emat
+*.full
+*.esav
+*.lock
+*.aux
+*.bbl
+*.blg
+*.log.latex
+.DS_Store
+__MACOSX/
+informe.zip

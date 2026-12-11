@@ -1,0 +1,95 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,booktabs,graphicx,siunitx,url}
+% Plantilla U1 adaptada al Hito 3: A4, 11 pt, margen 2.4 cm.
+\title{Hito 3: simulación reproducible de una viga bicapa con APDL y PyMAPDL}
+\author{Emilio Catalán Contreras \\ Agustin Roman}
+\date{11 de diciembre de 2026}
+\begin{document}
+\maketitle
+\section{Problema y objetivo}
+Se estudió una viga simplemente apoyada de madera y hormigón, con el objetivo de verificar la equivalencia entre APDL y PyMAPDL, seleccionar una malla adecuada y analizar la influencia de la carga y de la rigidez del hormigón sobre su respuesta.
+
+\section{Datos, supuestos y método}
+Se consideró una longitud $L=5000$ mm, ancho común $b=200$ mm, alturas de madera y hormigón de 300 y 100 mm, respectivamente. Para la madera se utilizó $E_m=10000$ MPa y $\nu_m=0.30$; para el hormigón, $E_c=30000$ MPa y $\nu_c=0.20$ en el caso base. La carga vertical superior fue $q=8$ N/mm hacia abajo. En A $(0,0)$ se restringieron $U_X$ y $U_Y$; en B $(5000,0)$ solo $U_Y$.
+
+El modelo utiliza PLANE182, KEYOPT(1)=2, KEYOPT(3)=3 y espesor de 200 mm \cite{plane182,u3l5}. Se supone elasticidad lineal, pequeñas deformaciones, unión perfecta con nodos compartidos y ausencia de peso propio. La madera se idealizó mediante propiedades isotrópicas efectivas.
+
+La referencia independiente de Euler--Bernoulli se implementó en \texttt{src/referencia.py}, con $A_i$, $I_i$ e $y_i$ de cada capa \cite{u3l5}:
+\[
+\bar y=\frac{\sum E_i A_i y_i}{\sum E_i A_i},\qquad
+D=\sum E_i[I_i+A_i(y_i-\bar y)^2].
+\]
+\[
+R_A=R_B=\frac{qL}{2},\quad
+u_y=-\frac{5qL^4}{384D},\quad
+\sigma_{xx,i}=-\frac{E_i(qL^2/8)(y_i-\bar y)}{D}.
+\]
+Para el caso base se obtuvo $\bar y=250$ mm y $D=1.7\times10^{13}$ N\,mm$^2$. El modelo de viga desprecia la deformación por cortante, a diferencia del continuo 2D.
+
+\noindent\textbf{Equivalencia de implementación.} En \texttt{apdl/modelo\_base.mac} y \texttt{src/modelo.py} se conservaron los datos y la conectividad suministrada. Los comandos ET, KEYOPT, R y MP corresponden a los métodos \texttt{et}, \texttt{keyopt}, \texttt{r} y \texttt{mp}; D y F a \texttt{d} y \texttt{f}; y *GET a \texttt{get\_value}. Se recuperaron tensiones nodales por material mediante ESEL y ESOL, sin promediar entre capas \cite{get,pymapdl}. Las consultas se efectuaron en $(L/2,0)$ para $u_y$, y en $(L/2,150)$ y $(L/2,350)$ mm para las tensiones.
+
+El archivo \texttt{salidas/verificacion.csv} registró 82 controles aprobados, ninguno fallido y 60 comparaciones analíticas sin criterio de aceptación. Los CSV de cada ejecución, registros del solver y \texttt{convergencia\_cambios.csv} permiten reconstruir el análisis. Se empleó Python 3.13.14, PyMAPDL 0.74.1 y MAPDL 26.1. Para referencias casi nulas ($|Q_{ref}|\leq10^{-8}$), el postproceso utiliza tolerancia absoluta de $10^{-8}$ en la unidad original.
+
+\newpage
+\section{Resultados y verificación}
+\begin{table}[h!]
+\centering
+\caption{Caso base: resultados analíticos y simulaciones MAPDL.}
+\begin{tabular}{lrrrrr}
+\toprule
+Caso & Elementos & $u_y$ [mm] & $R_A,R_B$ [N] & $\sigma_m$ [MPa] & $\sigma_c$ [MPa] \\
+\midrule
+Euler--Bernoulli & -- & -3.829657 & 20000 & 1.470588 & -4.411765 \\
+APDL M1 & 320 & -3.930829 & 20000 & 1.463936 & -4.401307 \\
+PyMAPDL M1 & 320 & -3.930829 & 20000 & 1.463936 & -4.401307 \\
+PyMAPDL M2 & 1280 & -3.948547 & 20000 & 1.465507 & -4.405954 \\
+PyMAPDL M3 & 5120 & -3.964161 & 20000 & 1.465900 & -4.407117 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La resultante aplicada fue $-qL=-40000$ N. Los cinco resultados de APDL y PyMAPDL en M1 cumplieron la tolerancia propia $10^{-6}+10^{-6}|Q_{\mathrm{APDL}}|$ en la unidad correspondiente. Se verificó el equilibrio con $e_R=100|R_A+R_B-qL|/|qL|$, inferior al 0.1\% en los casos ejecutados. Las siete pruebas Python fueron aprobadas.
+
+\begin{table}[h!]
+\centering
+\caption{Cambio relativo entre mallas y criterio docente.}
+\begin{tabular}{lrrrr}
+\toprule
+Variable & M1--M2 [\%] & M2--M3 [\%] & Límite [\%] & Cumple \\
+\midrule
+Desplazamiento & 0.4487 & 0.3939 & 2 & Sí \\
+Tensión madera & 0.1072 & 0.0268 & 5 & Sí \\
+Tensión hormigón & 0.1055 & 0.0264 & 5 & Sí \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.74\linewidth,height=6.0cm,keepaspectratio]{figures/convergencia.png}
+\caption{Convergencia de la magnitud del desplazamiento central; resultados del solver y referencia independiente.}
+\end{figure}
+
+Se calculó $c_Q=100|Q_{\mathrm{fina}}-Q_{\mathrm{previa}}|/|Q_{\mathrm{fina}}|$ \cite{u3l7}. Se seleccionó M2 porque su cambio respecto a M3 cumple los tres límites, con un 75\% menos de elementos. En M2, la diferencia respecto a Euler--Bernoulli fue 3.10\% en desplazamiento, 0.35\% en tensión de madera y 0.13\% en hormigón. Los umbrales de malla no se aplicaron al contraste analítico. Una diferencia persistente puede deberse al cortante o a los apoyos localizados; para distinguir estos efectos se requerirían comparaciones controladas manteniendo el resto del modelo fijo.
+
+\newpage
+\section{Interpretación y conclusiones}
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.74\linewidth,height=5.5cm,keepaspectratio]{figures/sensibilidad.png}
+\caption{Sensibilidad de $|u_y|$ respecto a la carga y al módulo del hormigón, con malla M2 fija.}
+\end{figure}
+
+Se ejecutaron las nueve combinaciones de $q=6.4,8,9.6$ N/mm y $E_c=24000,30000,36000$ MPa. Todos los casos terminaron con estado \texttt{ok}. Para $E_c=30000$ MPa, la magnitud de la flecha aumentó de 3.1588 a 4.7383 mm al incrementar la carga. Para $q=8$ N/mm, disminuyó de 4.3020 a 3.6971 mm al aumentar $E_c$. Se verificó la proporcionalidad respecto a la carga con tolerancia propia de 0.1\%. Esto confirma las tendencias esperadas bajo elasticidad lineal, separando la sensibilidad física del refinamiento de malla.
+
+La evidencia permite verificar la implementación y comparar tendencias en el rango estudiado, pero no certificar la seguridad ni validar el comportamiento real. No se consideraron deslizamiento entre capas, fisuración ni anisotropía real de la madera. Para una futura validación se propone medir la flecha central con un transductor bajo cargas conocidas y contrastarla con el modelo, registrando las propiedades y condiciones de apoyo. Esta medición no se realizó.
+
+\section*{Declaración de uso de IA}
+Se utilizó ChatGPT (OpenAI) como apoyo para interpretar la consigna, adaptar bloques de APDL y PyMAPDL, elaborar la referencia y el postproceso, y redactar el informe. Las decisiones se contrastaron con el material docente, las siete pruebas Python, las ejecuciones locales de MAPDL y los controles del CSV. No se empleó IA como fuente de validación física ni para generar resultados de simulación ficticios.
+
+\bibliographystyle{plain}
+\bibliography{referencias}
+\end{document}

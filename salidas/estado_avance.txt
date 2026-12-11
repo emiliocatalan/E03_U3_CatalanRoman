@@ -1,0 +1,4 @@
+10-12-2026 (Chile). Entorno de preparación, no entorno de laboratorio.
+La importación de ansys.mapdl.core falló: ModuleNotFoundError: No module named 'ansys'.
+No se ejecutaron casos APDL ni PyMAPDL. No hay resultados numéricos MEF, logs del motor, elección de malla ni convergencia demostrada.
+Las salidas de referencia_analitica.csv se obtuvieron exclusivamente mediante las ecuaciones de Euler-Bernoulli.

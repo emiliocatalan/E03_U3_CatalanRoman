@@ -1,0 +1,26 @@
+! APDL log script generated using PyMAPDL (ansys.mapdl.core 0.74.1)
+/STATUS,PROD
+/OUT,_input_tmp_dwfensmmdb_.out
+/INP,'C:\Users\emili\OneDrive\Desktop\Ev3\E03_U3_Avance_Catalan (2)\E03_U3_Archivos_estudiante\salidas\apdl_20261211_000635_150829\modelo_base.mac'
+/OUT,/INQUIRE,,DIRECTORY,,
+*STATUS,,,,,,,,,,,,
+*STATUS,_PRM,,,,,,,,,,,
+*STATUS,PRM_,,,,,,,,,,,
+*STATUS,,,,,,,,,,,,
+*STATUS,_PRM,,,,,,,,,,,
+*STATUS,PRM_,,,,,,,,,,,
+*STATUS,,,,,,,,,,,,
+*STATUS,_PRM,,,,,,,,,,,
+*STATUS,PRM_,,,,,,,,,,,
+*STATUS,,,,,,,,,,,,
+*STATUS,_PRM,,,,,,,,,,,
+*STATUS,PRM_,,,,,,,,,,,
+*STATUS,,,,,,,,,,,,
+*STATUS,_PRM,,,,,,,,,,,
+*STATUS,PRM_,,,,,,,,,,,
+*STATUS,,,,,,,,,,,,
+*STATUS,_PRM,,,,,,,,,,,
+*STATUS,PRM_,,,,,,,,,,,
+/INQUIRE,,DIRECTORY,,
+/INQUIRE,,DIRECTORY,,
+FINISH

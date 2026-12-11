@@ -1,0 +1,143 @@
+caso,prueba,valor,referencia,tolerancia,unidad,cumple,observacion
+CONV_M1,resultante nodal,0.0,0,1e-08,%,True,
+CONV_M1,equilibrio vertical,4.119719960726798e-09,0,0.1,%,True,
+CONV_M1,EB u_c_mm,-3.9308286500470655,-3.829656862745098,,mm,no aplica,Referencia analitica; diferencia porcentual = 2.641797710028976
+CONV_M1,EB RAy_N,19999.99999921363,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 3.9318547351285814e-09
+CONV_M1,EB RBy_N,19999.999999138487,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 4.307566996430978e-09
+CONV_M1,EB sx_m_MPa,1.4639357328414917,1.4705882352941178,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.4523701667785715
+CONV_M1,EB sx_c_MPa,-4.401307106018066,-4.411764705882353,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.23703893025716855
+CONV_M2,resultante nodal,0.0,0,1e-08,%,True,
+CONV_M2,equilibrio vertical,1.2832897482439876e-08,0,0.1,%,True,
+CONV_M2,EB u_c_mm,-3.9485474471781603,-3.829656862745098,,mm,no aplica,Referencia analitica; diferencia porcentual = 3.1044709407161237
+CONV_M2,EB RAy_N,19999.999997321105,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.3394474080996587e-08
+CONV_M2,EB RBy_N,19999.99999754574,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.2271302693989128e-08
+CONV_M2,EB sx_m_MPa,1.4655067920684814,1.4705882352941178,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.3455381393432688
+CONV_M2,EB sx_c_MPa,-4.405954122543335,-4.411764705882353,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.13170655568441464
+CONV_M3,resultante nodal,0.0,0,1e-08,%,True,
+CONV_M3,equilibrio vertical,6.055501216906123e-08,0,0.1,%,True,
+CONV_M3,EB u_c_mm,-3.9641613448846935,-3.829656862745098,,mm,no aplica,Referencia analitica; diferencia porcentual = 3.512181037629119
+CONV_M3,EB RAy_N,19999.99999077524,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 4.612380507751368e-08
+CONV_M3,EB RBy_N,19999.999985002756,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 7.498621926060878e-08
+CONV_M3,EB sx_m_MPa,1.4659000039100647,1.4705882352941178,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.3187997341156077
+CONV_M3,EB sx_c_MPa,-4.4071173667907715,-4.411764705882353,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.10533968607585345
+P11,resultante nodal,0.0,0,1e-08,%,True,
+P11,equilibrio vertical,1.1029987945221365e-08,0,0.1,%,True,
+P11,EB u_c_mm,-3.4415955133287657,-3.345824411134904,,mm,no aplica,Referencia analitica; diferencia porcentual = 2.8624067023701434
+P11,EB RAy_N,15999.999998367488,16000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.0203200417890912e-08
+P11,EB RBy_N,15999.999998102918,16000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.1856764103868045e-08
+P11,EB sx_m_MPa,1.1382322907447815,1.1420413990007139,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.33353504166008
+P11,EB sx_c_MPa,-3.422023057937622,-3.4261241970021414,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.11970199644565899
+P12,resultante nodal,0.0,0,1e-08,%,True,
+P12,equilibrio vertical,1.2831128515244928e-08,0,0.1,%,True,
+P12,EB u_c_mm,-3.15883795774253,-3.0637254901960786,,mm,no aplica,Referencia analitica; diferencia porcentual = 3.104470940716167
+P12,EB RAy_N,15999.99999785721,16000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.3392434539127863e-08
+P12,EB RBy_N,15999.999998036828,16000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.2269822491361992e-08
+P12,EB sx_m_MPa,1.1724053621292114,1.1764705882352942,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.34554421901703214
+P12,EB sx_c_MPa,-3.5247632265090942,-3.5294117647058822,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.13170858224232695
+P13,resultante nodal,0.0,0,1e-08,%,True,
+P13,equilibrio vertical,9.949417290044948e-09,0,0.1,%,True,
+P13,EB u_c_mm,-2.957666522025672,-2.8631517574546055,,mm,no aplica,Referencia analitica; diferencia porcentual = 3.3010742209170227
+P13,EB RAy_N,15999.999998554074,16000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 9.037034942593892e-09
+P13,EB RBy_N,15999.99999826211,16000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.0861811006179778e-08
+P13,EB sx_m_MPa,1.1951202154159544,1.1994002998500746,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.3568520396947719
+P13,EB sx_c_MPa,-3.5930548906326294,-3.5982008995502257,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.1430161645015308
+P21,resultante nodal,0.0,0,1e-08,%,True,
+P21,equilibrio vertical,1.1029314919142053e-08,0,0.1,%,True,
+P21,EB u_c_mm,-4.301994391660956,-4.18228051391863,,mm,no aplica,Referencia analitica; diferencia porcentual = 2.8624067023701087
+P21,EB RAy_N,19999.99999795975,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.0201256372965872e-08
+P21,EB RBy_N,19999.999997628525,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.1857373465318233e-08
+P21,EB sx_m_MPa,1.4227903485298157,1.4275517487508924,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.33353608548642555
+P21,EB sx_c_MPa,-4.277529001235962,-4.282655246252677,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.11969782114029764
+P22,resultante nodal,0.0,0,1e-08,%,True,
+P22,equilibrio vertical,1.2832897482439876e-08,0,0.1,%,True,
+P22,EB u_c_mm,-3.9485474471781603,-3.829656862745098,,mm,no aplica,Referencia analitica; diferencia porcentual = 3.1044709407161237
+P22,EB RAy_N,19999.999997321105,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.3394474080996587e-08
+P22,EB RBy_N,19999.99999754574,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.2271302693989128e-08
+P22,EB sx_m_MPa,1.4655067920684814,1.4705882352941178,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.3455381393432688
+P22,EB sx_c_MPa,-4.405954122543335,-4.411764705882353,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.13170655568441464
+P23,resultante nodal,0.0,0,1e-08,%,True,
+P23,equilibrio vertical,9.949235391104593e-09,0,0.1,%,True,
+P23,EB u_c_mm,-3.6970831525320893,-3.578939696818257,,mm,no aplica,Referencia analitica; diferencia porcentual = 3.3010742209169948
+P23,EB RAy_N,19999.999998192667,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 9.036666597239673e-09
+P23,EB RBy_N,19999.99999782764,20000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.0861804184969515e-08
+P23,EB sx_m_MPa,1.4939002394676208,1.4992503748125932,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.356854027509653
+P23,EB sx_c_MPa,-4.491318464279175,-4.497751124437782,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.14301947752636465
+P31,resultante nodal,0.0,0,1e-08,%,True,
+P31,equilibrio vertical,1.1029214874724858e-08,0,0.1,%,True,
+P31,EB u_c_mm,-5.162393269993147,-5.0187366167023555,,mm,no aplica,Referencia analitica; diferencia porcentual = 2.8624067023701123
+P31,EB RAy_N,23999.9999975515,24000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.0202090076442498e-08
+P31,EB RBy_N,23999.99999715448,24000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.1856339673007217e-08
+P31,EB sx_m_MPa,1.7073484659194946,1.7130620985010705,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.33353330194949127
+P31,EB sx_c_MPa,-5.133034706115723,-5.139186295503213,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.1196996768315751
+P32,resultante nodal,0.0,0,1e-08,%,True,
+P32,equilibrio vertical,1.2831272518572708e-08,0,0.1,%,True,
+P32,EB u_c_mm,-4.738256936613795,-4.595588235294118,,mm,no aplica,Referencia analitica; diferencia porcentual = 3.1044709407161815
+P32,EB RAy_N,23999.999996785766,24000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.3392642964997018e-08
+P32,EB RBy_N,23999.99999705522,24000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.2269917230393427e-08
+P32,EB sx_m_MPa,1.758608102798462,1.7647058823529411,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.3455408414204886
+P32,EB sx_c_MPa,-5.287144899368286,-5.294117647058823,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.13170745637681452
+P33,resultante nodal,0.0,0,1e-08,%,True,
+P33,equilibrio vertical,9.949250549349624e-09,0,0.1,%,True,
+P33,EB u_c_mm,-4.436499783038507,-4.294727636181908,,mm,no aplica,Referencia analitica; diferencia porcentual = 3.3010742209170076
+P33,EB RAy_N,23999.99999783122,24000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 9.03658777436552e-09
+P33,EB RBy_N,23999.99999739314,24000.0,,N,no aplica,Referencia analitica; diferencia porcentual = 1.0861913324333727e-08
+P33,EB sx_m_MPa,1.7926803231239319,1.7991004497751117,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.35685203969474727
+P33,EB sx_c_MPa,-5.38958215713501,-5.397301349325337,,MPa,no aplica,Referencia analitica; diferencia porcentual = 0.14301947752634492
+APDL_M1,resultante nodal,0.0,0,1e-08,%,True,
+APDL_M1,equilibrio vertical,4.119719960726798e-09,0,0.1,%,True,
+M1,APDL-PyMAPDL u_c_mm,0.0,0,4.930828650047065e-06,mm,True,
+M1,APDL-PyMAPDL RAy_N,0.0,0,0.02000099999921363,N,True,
+M1,APDL-PyMAPDL RBy_N,0.0,0,0.020000999999138486,N,True,
+M1,APDL-PyMAPDL sx_m_MPa,0.0,0,2.4639357328414915e-06,MPa,True,
+M1,APDL-PyMAPDL sx_c_MPa,0.0,0,5.401307106018066e-06,MPa,True,
+M1-M2,cambio u_c_mm,0.44874216070918926,0,2.0,%,True,
+M1-M2,cambio sx_m_MPa,0.10720245279602446,0,5.0,%,True,
+M1-M2,cambio sx_c_MPa,0.10547128717232458,0,5.0,%,True,
+M2-M3,cambio u_c_mm,0.3938764431644841,0,2.0,%,True,
+M2-M3,cambio sx_m_MPa,0.026823919812703413,0,5.0,%,True,
+M2-M3,cambio sx_c_MPa,0.026394673674951137,0,5.0,%,True,
+P11,linealidad u_c_mm,2.5807170431863598e-14,0,0.1,%,True,
+P11,linealidad RAy_N,1.9440449252379512e-12,0,0.1,%,True,
+P11,linealidad RBy_N,6.025402399960103e-13,0,0.1,%,True,
+P11,linealidad sx_m_MPa,1.047319526290998e-06,0,0.1,%,True,
+P11,linealidad sx_c_MPa,4.180309115814154e-06,0,0.1,%,True,
+P21,linealidad u_c_mm,0.0,0,0.1,%,True,
+P21,linealidad RAy_N,0.0,0,0.1,%,True,
+P21,linealidad RBy_N,0.0,0,0.1,%,True,
+P21,linealidad sx_m_MPa,0.0,0,0.1,%,True,
+P21,linealidad sx_c_MPa,0.0,0,0.1,%,True,
+P31,linealidad u_c_mm,0.0,0,0.1,%,True,
+P31,linealidad RAy_N,8.337034767102324e-13,0,0.1,%,True,
+P31,linealidad RBy_N,1.0307606621315398e-12,0,0.1,%,True,
+P31,linealidad sx_m_MPa,2.792852083114559e-06,0,0.1,%,True,
+P31,linealidad sx_c_MPa,1.8579151510486134e-06,0,0.1,%,True,
+P12,linealidad u_c_mm,4.217587756550501e-14,0,0.1,%,True,
+P12,linealidad RAy_N,2.0349943954895038e-12,0,0.1,%,True,
+P12,linealidad RBy_N,1.4779288905623696e-12,0,0.1,%,True,
+P12,linealidad sx_m_MPa,6.100754195849329e-06,0,0.1,%,True,
+P12,linealidad sx_c_MPa,2.0292305570699045e-06,0,0.1,%,True,
+P22,linealidad u_c_mm,0.0,0,0.1,%,True,
+P22,linealidad RAy_N,0.0,0,0.1,%,True,
+P22,linealidad RBy_N,0.0,0,0.1,%,True,
+P22,linealidad sx_m_MPa,0.0,0,0.1,%,True,
+P22,linealidad sx_c_MPa,0.0,0,0.1,%,True,
+P32,linealidad u_c_mm,5.6234503420673357e-14,0,0.1,%,True,
+P32,linealidad RAy_N,1.83414764882108e-12,0,0.1,%,True,
+P32,linealidad RBy_N,1.3945585428896205e-12,0,0.1,%,True,
+P32,linealidad sx_m_MPa,2.711446313475087e-06,0,0.1,%,True,
+P32,linealidad sx_c_MPa,9.018802419870148e-07,0,0.1,%,True,
+P13,linealidad u_c_mm,1.5014850610876544e-14,0,0.1,%,True,
+P13,linealidad RAy_N,3.751665645152354e-13,0,0.1,%,True,
+P13,linealidad RBy_N,1.1368683773396447e-14,0,0.1,%,True,
+P13,linealidad sx_m_MPa,1.9949338792353273e-06,0,0.1,%,True,
+P13,linealidad sx_c_MPa,3.3177698959361565e-06,0,0.1,%,True,
+P23,linealidad u_c_mm,0.0,0,0.1,%,True,
+P23,linealidad RAy_N,0.0,0,0.1,%,True,
+P23,linealidad RBy_N,0.0,0,0.1,%,True,
+P23,linealidad sx_m_MPa,0.0,0,0.1,%,True,
+P23,linealidad sx_c_MPa,0.0,0,0.1,%,True,
+P33,linealidad u_c_mm,0.0,0,0.1,%,True,
+P33,linealidad RAy_N,7.579122515459302e-14,0,0.1,%,True,
+P33,linealidad RBy_N,1.0610771521836685e-13,0,0.1,%,True,
+P33,linealidad sx_m_MPa,1.994933910200777e-06,0,0.1,%,True,
+P33,linealidad sx_c_MPa,0.0,0,0.1,%,True,
